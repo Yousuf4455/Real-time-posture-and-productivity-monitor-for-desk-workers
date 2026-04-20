@@ -71,7 +71,7 @@ OfficeAssistant/
 
 **4. Run**
 
-Double-click `baslat.bat` — or from the terminal:
+Double-click `start.bat` — or from the terminal:
 
 ```bash
 python prototype.py
@@ -128,7 +128,7 @@ OfficeAssistant/
 │   └── report.py           # HTML report generator
 ├── logs/                   # Session CSVs and HTML reports 
 ├── prototype.py            # Main application
-├── baslat.bat              # Windows launcher
+├── start.bat              # Windows launcher
 └── requirements.txt
 ```
 
